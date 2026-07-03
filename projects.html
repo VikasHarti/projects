@@ -60,6 +60,7 @@
         <li><a href="projects.html" class="nav-link active" aria-current="page">Projects</a></li>
         <li><a href="contact.html" class="nav-link">Contact</a></li>
         <li><a href="todo.html" class="nav-link">Tasks</a></li>
+        <li><a href="weather.html" class="nav-link">Weather</a></li>
       </ul>
     </nav>
   </header>
@@ -168,6 +169,34 @@
             <div class="project-links">
               <a href="https://github.com" class="project-link" aria-label="View Semantic Document Generator source code on GitHub" target="_blank" rel="noopener">
                 <span>Code</span>
+                <svg aria-hidden="true" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 0 0 3 8.25v10.5A2.25 2.25 0 0 0 5.25 21h10.5A2.25 2.25 0 0 0 18 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 5 (Development) -->
+        <article class="card project-card" data-category="dev" aria-labelledby="project-5-title">
+          <svg viewBox="0 0 400 220" width="100%" height="auto" aria-label="Graphic depicting an accessible weather dashboard client interface" role="img">
+            <rect width="100%" height="100%" fill="var(--bg-tertiary)" />
+            <!-- Cloud -->
+            <path d="M150 135h70a25 25 0 0 0 5-49a22 22 0 0 0-41-11a18 18 0 0 0-34 11a19 19 0 0 0 0 49z" fill="none" stroke="var(--primary)" stroke-width="4" stroke-linejoin="round" />
+            <!-- Sun behind cloud -->
+            <path d="M165 70a18 18 0 1 1 20 20" fill="none" stroke="var(--secondary)" stroke-width="4" />
+            <!-- Rain drops -->
+            <line x1="160" y1="145" x2="155" y2="155" stroke="var(--primary)" stroke-width="3" stroke-linecap="round" />
+            <line x1="180" y1="145" x2="175" y2="155" stroke="var(--primary)" stroke-width="3" stroke-linecap="round" />
+            <line x1="200" y1="145" x2="195" y2="155" stroke="var(--primary)" stroke-width="3" stroke-linecap="round" />
+          </svg>
+          <h3 id="project-5-title" style="margin-top: 1.5rem;">Asynchronous Weather Hub</h3>
+          <p>A dynamic, real-time dashboard fetching meteorological metrics from a public REST API. Fully keyboard navigable, screen reader optimized, and persisting searches.</p>
+          <div class="project-meta">
+            <span class="skill-tag" style="margin: 0; padding: 0.25rem 0.75rem; font-size: 0.75rem;">JS / Fetch API</span>
+            <div class="project-links">
+              <a href="weather.html" class="project-link" aria-label="View Weather Dashboard live demo">
+                <span>Demo</span>
                 <svg aria-hidden="true" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 0 0 3 8.25v10.5A2.25 2.25 0 0 0 5.25 21h10.5A2.25 2.25 0 0 0 18 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25"/>
                 </svg>
