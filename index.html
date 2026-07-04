@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Thiranex | Accessible & Modern Developer Portfolio - Home</title>
+  <title>Thiranex | Accessible & Modern Developer Portfolio</title>
   
   <!-- SEO & Open Graph Metadata -->
   <meta name="description" content="Thiranex is a highly accessible, fast, and modern developer portfolio adhering strictly to WCAG 2.1 standards and semantic HTML5 design.">
@@ -29,11 +29,11 @@
   <!-- Header Section -->
   <header class="header-container">
     <nav class="navbar" aria-label="Primary Navigation">
-      <a href="index.html" class="nav-logo" aria-label="Thiranex Portfolio Home">
+      <a href="/" class="nav-logo" aria-label="Thiranex Portfolio Home" data-link>
         Thiranex<span class="accent-dot" aria-hidden="true">.</span>
       </a>
       
-      <!-- Controls (Theme Toggle & Mobile Hamburger) -->
+      <!-- Controls (Theme Toggle, Cart & Mobile Hamburger) -->
       <div class="controls-container">
         <!-- Theme Switcher -->
         <button id="theme-toggle" class="theme-toggle-btn" aria-label="Switch to light theme" type="button">
@@ -46,6 +46,14 @@
             <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m0 13.5V21M4.22 4.22l1.59 1.59m12.38 12.38 1.59 1.59M3 12h2.25m13.5 0H21M4.22 19.78l1.59-1.59m12.38-12.38 1.59-1.59M12 7.5a4.5 4.5 0 1 0 0 9 4.5 4.5 0 0 0 0-9Z"/>
           </svg>
         </button>
+
+        <!-- Shopping Cart Icon -->
+        <button id="cart-toggle" class="cart-toggle-btn" aria-label="Shopping Cart, 0 items" aria-expanded="false" aria-controls="cart-drawer" type="button">
+          <svg aria-hidden="true" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 10.5V6a3.75 3.75 0 1 0-7.5 0v4.5m11.356-1.993 1.263 12c.07.665-.45 1.243-1.119 1.243H4.25a1.125 1.125 0 0 1-1.12-1.243l1.264-12A1.125 1.125 0 0 1 5.513 7.5h12.974c.576 0 1.059.435 1.119 1.007ZM8.625 10.5a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Zm7.5 0a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Z"/>
+          </svg>
+          <span id="cart-badge" class="cart-badge" aria-hidden="true" style="display: none;">0</span>
+        </button>
         
         <!-- Mobile Menu Trigger -->
         <button id="menu-toggle" class="mobile-menu-btn" aria-haspopup="true" aria-expanded="false" aria-controls="nav-links-list" aria-label="Toggle Mobile Menu" type="button">
@@ -57,100 +65,50 @@
 
       <!-- Nav Links -->
       <ul id="nav-links-list" class="nav-links">
-        <li><a href="index.html" class="nav-link active" aria-current="page">Home</a></li>
-        <li><a href="about.html" class="nav-link">About</a></li>
-        <li><a href="projects.html" class="nav-link">Projects</a></li>
-        <li><a href="contact.html" class="nav-link">Contact</a></li>
-        <li><a href="todo.html" class="nav-link">Tasks</a></li>
-        <li><a href="weather.html" class="nav-link">Weather</a></li>
+        <li><a href="/" class="nav-link" data-link>Home</a></li>
+        <li><a href="/about" class="nav-link" data-link>About</a></li>
+        <li><a href="/projects" class="nav-link" data-link>Projects</a></li>
+        <li><a href="/store" class="nav-link" data-link>Store</a></li>
+        <li><a href="/contact" class="nav-link" data-link>Contact</a></li>
+        <li><a href="/tasks" class="nav-link" data-link>Tasks</a></li>
+        <li><a href="/weather" class="nav-link" data-link>Weather</a></li>
       </ul>
     </nav>
   </header>
 
-  <!-- Main Content -->
+  <!-- Main Content Area -->
   <main id="main-content" tabindex="-1">
-    
-    <!-- Hero Section -->
-    <section class="section hero-section" aria-label="Introduction">
-      <div class="grid-2">
-        <div class="hero-content">
-          <p class="hero-subtitle">Design Meet Accessibility</p>
-          <h1 class="hero-title">Crafting Beautiful, <br><span class="hero-gradient-text">Fully Inclusive</span> Web Experiences</h1>
-          <p>Hi, I'm Thiranex. I specialize in building blazing-fast, responsive web interfaces that do not compromise on accessibility. Every component is designed to be usable by everyone, everywhere.</p>
-          
-          <div class="hero-buttons">
-            <a href="projects.html" class="btn btn-primary">
-              View Projects
-              <svg aria-hidden="true" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"/>
-              </svg>
-            </a>
-            <a href="contact.html" class="btn btn-secondary">Get in Touch</a>
-          </div>
-        </div>
-        
-        <div class="hero-visual">
-          <div class="hero-blob-glow" aria-hidden="true"></div>
-          <div class="hero-image-wrapper">
-            <!-- Accessible placeholder image representing clean web standards -->
-            <svg viewBox="0 0 500 500" width="400" height="400" aria-label="Abstract code container styling showing inclusive technology logo" role="img">
-              <rect width="100%" height="100%" fill="var(--bg-tertiary)"/>
-              <circle cx="250" cy="250" r="160" fill="none" stroke="url(#gradient-paint)" stroke-width="8" />
-              <path d="M190 200 L250 250 L190 300 M310 200 L250 250 L310 300" stroke="url(#gradient-paint)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none" />
-              <line x1="250" y1="130" x2="250" y2="370" stroke="var(--primary)" stroke-width="4" stroke-dasharray="10 10"/>
-              <defs>
-                <linearGradient id="gradient-paint" x1="0%" y1="0%" x2="100%" y2="100%">
-                  <stop offset="0%" stop-color="var(--primary)"/>
-                  <stop offset="100%" stop-color="var(--secondary)"/>
-                </linearGradient>
-              </defs>
-            </svg>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Core Philosophy Section -->
-    <section class="section philosophy-section" aria-labelledby="philosophy-title">
-      <h2 id="philosophy-title">Core Philosophy</h2>
-      <p class="section-lead">True user experience is universal. We build websites with three foundation pillars:</p>
-      
-      <div class="grid-3" style="margin-top: 3rem;">
-        <!-- Card 1 -->
-        <article class="card">
-          <div class="card-icon" style="color: var(--primary); font-size: 2rem; margin-bottom: 1rem;" aria-hidden="true">
-            <svg width="32" height="32" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M10.05 4.575a1 1 0 0 1 .89.549l1.814 3.626 4.003.582a1 1 0 0 1 .554 1.705l-2.897 2.824.684 3.985a1 1 0 0 1-1.45 1.054L12 17.002l-3.58 1.877a1 1 0 0 1-1.45-1.054l.683-3.985-2.897-2.824a1 1 0 0 1 .554-1.705l4.003-.582 1.814-3.626a1 1 0 0 1 .89-.549z"/>
-            </svg>
-          </div>
-          <h3>Modern Semantics</h3>
-          <p>Using correct HTML5 markup ensures structural clarity, boosts search engine rankings, and makes screens easy to navigate for assistive devices.</p>
-        </article>
-        
-        <!-- Card 2 -->
-        <article class="card">
-          <div class="card-icon" style="color: var(--secondary); font-size: 2rem; margin-bottom: 1rem;" aria-hidden="true">
-            <svg width="32" height="32" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75M21 12c0 1.268-.63 2.39-1.593 3.068a3.745 3.745 0 0 1-1.043 3.296 3.745 3.745 0 0 1-3.296 1.043A3.745 3.745 0 0 1 12 21c-1.268 0-2.39-.63-3.068-1.593a3.746 3.746 0 0 1-3.296-1.043 3.745 3.745 0 0 1-1.043-3.296A3.745 3.745 0 0 1 3 12c0-1.268.63-2.39 1.593-3.068a3.745 3.745 0 0 1 1.043-3.296 3.746 3.746 0 0 1 3.296-1.043A3.746 3.746 0 0 1 12 3c1.268 0 2.39.63 3.068 1.593a3.746 3.746 0 0 1 3.296 1.043 3.746 3.746 0 0 1 1.043 3.296A3.745 3.745 0 0 1 21 12z"/>
-            </svg>
-          </div>
-          <h3>WCAG 2.1 Compliance</h3>
-          <p>Every element maintains strict color contrasts, focus indications, and keyboard layout functionality to meet WCAG AA and AAA standards.</p>
-        </article>
-        
-        <!-- Card 3 -->
-        <article class="card">
-          <div class="card-icon" style="color: var(--accent); font-size: 2rem; margin-bottom: 1rem;" aria-hidden="true">
-            <svg width="32" height="32" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" d="m3.75 13.5 10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z"/>
-            </svg>
-          </div>
-          <h3>Performance First</h3>
-          <p>Optimized asset pipelines and modern lightweight CSS styling deliver instantaneous load times, contributing directly to high Lighthouse scores.</p>
-        </article>
-      </div>
-    </section>
+    <!-- Content will be dynamically loaded here by the router -->
   </main>
+
+  <!-- Global Cart Drawer -->
+  <div id="cart-drawer" class="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-drawer-title" aria-hidden="true">
+    <div id="cart-drawer-backdrop" class="cart-drawer-backdrop"></div>
+    <div class="cart-drawer-content">
+      <div class="cart-drawer-header">
+        <h2 id="cart-drawer-title">Shopping Cart</h2>
+        <button id="cart-close" class="btn-close" aria-label="Close Shopping Cart" type="button">&times;</button>
+      </div>
+      
+      <div id="cart-items-container" class="cart-items-container">
+        <!-- Rendered dynamically -->
+      </div>
+      
+      <div id="cart-summary" class="cart-summary">
+        <!-- Rendered dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Global Modal Container (For details, checkout details, etc.) -->
+  <div id="global-modal" class="modal-overlay" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-content">
+      <!-- Injected dynamically -->
+    </div>
+  </div>
+
+  <!-- Global Screen Reader Announcements -->
+  <div id="sr-announcer" class="sr-only" aria-live="polite" aria-atomic="true"></div>
 
   <!-- Footer Section -->
   <footer>
@@ -175,7 +133,7 @@
     </div>
   </footer>
 
-  <!-- Core JavaScript -->
-  <script src="js/main.js"></script>
+  <!-- Core JavaScript Module Entry -->
+  <script type="module" src="js/main.js"></script>
 </body>
 </html>
